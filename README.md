@@ -1,3 +1,5 @@
+> **Note:** Gemini CLI has been replaced by [Antigravity CLI](https://antigravity.google/blog/introducing-google-antigravity-cli/). This project is outdated and no longer maintained.
+
 # Gemini CLI in Docker
 
 A convenient and isolated way to run the [Gemini CLI](https://github.com/google-gemini/gemini-cli) without needing to install Node.js or its dependencies on your local system. This repository provides automatically updated Docker images.
